@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="scroll-smooth">
 <head>
+    <meta name='impact-site-verification' value='6a0b42ff-1eb7-46dd-9211-62dfe475d281'>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ \App\Models\SiteSetting::getValue('meta_title', 'Best Product Reviews & Deals 2026') }}</title>
     <meta name="description" content="{{ \App\Models\SiteSetting::getValue('meta_description', 'Expert product reviews, comparisons, and the best deals.') }}">
     <meta name='impact-site-verification' value='9f399e36-b335-490e-a65c-54d316265ae7'>
     <meta name='impact-site-verification' value='d5902479-c40f-42a1-8462-1535224de2c5'>
+    <meta name='impact-site-verification' value='1f012fbb-30e3-4f53-98a7-f290f4a989f8'>
     <link rel="icon" type="image/png" href="{{ asset(\App\Models\SiteSetting::getValue('favicon', 'favicon.jpg')) }}?v=4">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>

@@ -32,6 +32,7 @@ services:
       - app
     networks:
       - laravel
+      - global-web
 
   mariadb:
     image: mariadb:10.11
@@ -90,6 +91,9 @@ services:
 networks:
   laravel:
     driver: bridge
+  global-web:
+    external: true
+    name: global-web
 
 volumes:
   db-data:
