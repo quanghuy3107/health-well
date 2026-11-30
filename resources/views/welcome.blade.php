@@ -12,6 +12,7 @@
     <!-- <meta name='impact-site-verification' value='a210153d-52b3-4f76-9ed2-da246122b330'> -->
     <meta name='impact-site-verification' value='9f399e36-b335-490e-a65c-54d316265ae7'>
     <meta name='impact-site-verification' value='d5902479-c40f-42a1-8462-1535224de2c5'>
+    <meta name='impact-site-verification' value='1f012fbb-30e3-4f53-98a7-f290f4a989f8'>
     <!-- Tailwind CSS (via CDN for standalone blade file, you can compile via Vite later) -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
